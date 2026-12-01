@@ -1,0 +1,41 @@
+---
+title: Tech Issue Guide
+layout: base.njk
+permalink: guide.html
+---
+<article class="guide">
+  <header class="guide-hero">
+    <p class="kicker">A field guide for people entering game dev</p>
+    <h1>When the Concept Artist Is a Prompt</h1>
+    <p class="dek">Generative AI is already inside the game art pipeline. This is the orientation I wish someone had handed me before I started reading about it — what's actually changing, who's angry about it and why, and what to do with that as someone about to walk into this industry myself.</p>
+  </header>
+
+  <nav class="guide-toc" aria-label="Guide sections">
+    <ol>
+    {% for section in collections.sectionsByOrder %}
+      <li><a href="#section-{{ section.data.order }}">{{ section.data.title }}</a></li>
+    {% endfor %}
+    </ol>
+  </nav>
+
+  {% for section in collections.sectionsByOrder %}
+  <section class="guide-section" id="section-{{ section.data.order }}">
+    <p class="section-label">{{ loop.index }} / {{ collections.sectionsByOrder.length }}</p>
+    <h2>{{ section.data.title }}</h2>
+    <div class="guide-body">
+      {{ section.templateContent | safe }}
+    </div>
+  </section>
+  {% endfor %}
+
+  <aside class="guide-next">
+    <h2>Where to Go Next</h2>
+    <p>If you only click three links out of everything on this page, make them these:</p>
+    <ul>
+      <li><a href="https://gdconf.com/article/gdc-2026-state-of-the-game-industry-reveals-impact-of-layoffs-generative-ai-and-more/">GDC's own survey</a> for the numbers, so you're not arguing from vibes.</li>
+      <li><a href="https://aftermath.site/ai-video-game-development-art-vibe-coding-midjourney/">Luke Plunkett's reporting</a> for the part the numbers don't capture.</li>
+      <li><a href="https://relishgames.com/journal/generative-ai-for-2d-game-art-tools-and-techniques/">Relish Games' workflow write-up</a> for an actual plan instead of just dread.</li>
+    </ul>
+    <p>Every source behind this guide — annotated, tagged, and organized by angle — lives in my research library on Zotero: <a href="https://www.zotero.org/groups/6658441/generative_ai_in_games/library">Generative AI in Games</a>.</p>
+  </aside>
+</article>

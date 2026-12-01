@@ -69,3 +69,108 @@ code {
   width: 100%;
   margin: 0;
 }
+
+/* Tech Issue Guide */
+.guide {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem 4rem;
+}
+
+.guide-hero {
+  padding: 2.5rem 0 2rem;
+  border-bottom: 1px solid #3a3d47;
+  margin-bottom: 2rem;
+}
+
+.guide-hero .kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  color: #9a9fae;
+  margin: 0 0 0.75rem;
+}
+
+.guide-hero h1 {
+  font-size: 2.1rem;
+  line-height: 1.2;
+  margin: 0 0 1rem;
+}
+
+.guide-hero .dek {
+  font-size: 1.05rem;
+  color: #c7c4bd;
+  margin: 0;
+}
+
+.guide-toc {
+  background-color: #2b2d35;
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.guide-toc ol {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.guide-toc a {
+  text-decoration: none;
+}
+
+.guide-toc a:hover {
+  text-decoration: underline;
+}
+
+.guide-section {
+  margin-bottom: 3rem;
+  padding-top: 0.5rem;
+}
+
+.guide-section .section-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6b7080;
+  margin: 0 0 0.25rem;
+}
+
+.guide-section h2 {
+  margin-top: 0;
+}
+
+.guide-body a {
+  text-decoration: underline;
+  text-decoration-color: #4a6a85;
+  text-underline-offset: 3px;
+}
+
+.guide-body a:hover {
+  text-decoration-color: #7cc4ff;
+}
+
+.guide-body h3 {
+  color: #e8e6e1;
+  font-size: 1.1rem;
+  margin-top: 1.75rem;
+}
+
+.bridge {
+  margin-top: 1.5rem;
+  padding-left: 1rem;
+  border-left: 3px solid #7cc4ff;
+  color: #aeb3c0;
+  font-style: italic;
+}
+
+.guide-next {
+  background-color: #2b2d35;
+  border-radius: 8px;
+  padding: 1.75rem 1.75rem 1.5rem;
+  margin-top: 3rem;
+}
+
+.guide-next h2 {
+  margin-top: 0;
+}

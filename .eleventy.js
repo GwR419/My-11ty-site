@@ -29,6 +29,12 @@ module.exports = function (eleventyConfig) {
   // Gallery images, one folder per topic
   eleventyConfig.addPassthroughCopy("./_src/img/");
 
+  // Tech Issue Guide: sections tagged "section" (see _src/sections/sections.json),
+  // sorted by their own "order" frontmatter instead of Eleventy's default date sort.
+  eleventyConfig.addCollection("sectionsByOrder", function (collectionApi) {
+    return collectionApi.getFilteredByTag("section").sort((a, b) => a.data.order - b.data.order);
+  });
+
   return {
     dir: {
       input: "_src",
