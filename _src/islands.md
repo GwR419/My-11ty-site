@@ -4,9 +4,15 @@ layout: base.njk
 permalink: islands.html
 ---
 
-# Islands
+<header class="page-intro">
+  <p class="kicker">@11ty/is-land + petite-vue + Three.js</p>
+  <h1>Islands</h1>
+  <p class="dek">Each demo below ships zero JavaScript until it actually scrolls into view &mdash; that's the whole pitch of the islands architecture. Open your network tab and watch the JS load in as you scroll.</p>
+</header>
 
-## A petite-vue counter
+<div class="island-demo">
+<h2>A petite-vue counter</h2>
+<p class="demo-note">The smallest possible island: one reactive counter, hydrated only once it's visible.</p>
 
 <is-land on:visible>
 
@@ -23,8 +29,11 @@ permalink: islands.html
 </template>
 
 </is-land>
+</div>
 
-## Reusable counters
+<div class="island-demo">
+<h2>Reusable counters</h2>
+<p class="demo-note">Same component, two instances &mdash; proving the pattern scales without copy-pasting the logic.</p>
 
 <is-land on:visible>
 
@@ -53,8 +62,11 @@ permalink: islands.html
 </template>
 
 </is-land>
+</div>
 
-## Three.js scene
+<div class="island-demo">
+<h2>Three.js scene</h2>
+<p class="demo-note">A bundled, minified Three.js scene that only loads once it's on screen &mdash; not on every page that happens to link here.</p>
 
 <is-land on:visible>
 <template data-island>
@@ -62,3 +74,4 @@ permalink: islands.html
 <script type="module" src="js/threeScene.js"></script>
 </template>
 </is-land>
+</div>

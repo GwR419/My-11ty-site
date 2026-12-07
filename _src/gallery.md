@@ -4,9 +4,11 @@ layout: base.njk
 permalink: gallery.html
 ---
 
-# Gallery
-
-Pick a button to show one set of images.
+<header class="page-intro">
+  <p class="kicker">Hand-built filtering</p>
+  <h1>Gallery</h1>
+  <p class="dek">Pick a button to show one set of images. Every filter button and image tag on this page is written out by hand, section by section &mdash; compare it with the automatic version once you've seen this one.</p>
+</header>
 
 <is-land on:visible>
 

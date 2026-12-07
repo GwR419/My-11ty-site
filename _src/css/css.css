@@ -70,6 +70,102 @@ code {
   margin: 0;
 }
 
+/* Shared page intro header: Home, Islands, Gallery, Gallery (auto) */
+.page-intro {
+  padding: 2.5rem 0 2rem;
+  border-bottom: 1px solid #3a3d47;
+  margin-bottom: 2rem;
+}
+
+.page-intro .kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  color: #9a9fae;
+  margin: 0 0 0.75rem;
+}
+
+.page-intro h1 {
+  font-size: 2.1rem;
+  line-height: 1.2;
+  margin: 0 0 1rem;
+}
+
+.page-intro .dek {
+  font-size: 1.05rem;
+  color: #c7c4bd;
+  margin: 0;
+}
+
+/* Home page link cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.card {
+  display: block;
+  background-color: #2b2d35;
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  text-decoration: none;
+  color: inherit;
+  transition: background-color 0.15s ease;
+}
+
+.card:hover {
+  background-color: #34384a;
+}
+
+.card h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.1rem;
+}
+
+.card p {
+  margin: 0;
+  color: #c7c4bd;
+  font-size: 0.92rem;
+}
+
+/* Islands demos */
+.island-demo {
+  background-color: #2b2d35;
+  border-radius: 8px;
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 1.75rem;
+}
+
+.island-demo h2 {
+  margin-top: 0;
+}
+
+.demo-note {
+  color: #9a9fae;
+  font-size: 0.9rem;
+  margin-top: -0.25rem;
+}
+
+/* Site footer */
+.site-footer {
+  border-top: 1px solid #3a3d47;
+  margin-top: 3rem;
+  padding: 1.5rem 1.5rem 2rem;
+  color: #9a9fae;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.site-footer a {
+  color: #9a9fae;
+}
+
+.site-footer a:hover {
+  color: #7cc4ff;
+}
+
 /* Tech Issue Guide */
 .guide {
   max-width: 700px;
