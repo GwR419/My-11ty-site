@@ -18,8 +18,11 @@
     <nav><a href="index.html">Home</a> | <a href="guide.html">Guide</a> | <a href="islands.html">Islands</a> | <a href="gallery.html">Gallery</a> | <a href="gallery-auto.html">Gallery (auto)</a></nav>
 
     <main>
-    <h1>Gallery</h1>
-<p>Pick a button to show one set of images.</p>
+    <header class="page-intro">
+  <p class="kicker">Hand-built filtering</p>
+  <h1>Gallery</h1>
+  <p class="dek">Pick a button to show one set of images. Every filter button and image tag on this page is written out by hand, section by section &mdash; compare it with the automatic version once you've seen this one.</p>
+</header>
 <is-land on:visible>
 <div id="gallery" v-scope="{ active: 'all' }">
   <div class="filters">
@@ -62,6 +65,10 @@
 </is-land>
 
     </main>
+
+    <footer class="site-footer">
+      <p>Gavin Redding &middot; <a href="https://github.com/GwR419/My-11ty-site">GitHub</a> &middot; <a href="https://www.zotero.org/groups/6658441/generative_ai_in_games/library">Zotero research library</a></p>
+    </footer>
 
 </body>
 </html>

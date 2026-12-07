@@ -18,8 +18,14 @@
     <nav><a href="index.html">Home</a> | <a href="guide.html">Guide</a> | <a href="islands.html">Islands</a> | <a href="gallery.html">Gallery</a> | <a href="gallery-auto.html">Gallery (auto)</a></nav>
 
     <main>
-    <h1>Islands</h1>
+    <header class="page-intro">
+  <p class="kicker">@11ty/is-land + petite-vue + Three.js</p>
+  <h1>Islands</h1>
+  <p class="dek">Each demo below ships zero JavaScript until it actually scrolls into view &mdash; that's the whole pitch of the islands architecture. Open your network tab and watch the JS load in as you scroll.</p>
+</header>
+<div class="island-demo">
 <h2>A petite-vue counter</h2>
+<p class="demo-note">The smallest possible island: one reactive counter, hydrated only once it's visible.</p>
 <is-land on:visible>
 <div id="counter" v-scope="{ count: 0 }">
   <p>Count: <span v-text="count"></span></p>
@@ -32,7 +38,10 @@
 </script>
 </template>
 </is-land>
+</div>
+<div class="island-demo">
 <h2>Reusable counters</h2>
+<p class="demo-note">Same component, two instances &mdash; proving the pattern scales without copy-pasting the logic.</p>
 <is-land on:visible>
 <div id="counters">
   <div v-scope="Counter({ initialCount: 5 })">
@@ -57,15 +66,23 @@
 </script>
 </template>
 </is-land>
+</div>
+<div class="island-demo">
 <h2>Three.js scene</h2>
+<p class="demo-note">A bundled, minified Three.js scene that only loads once it's on screen &mdash; not on every page that happens to link here.</p>
 <is-land on:visible>
 <template data-island>
 <div id="scene-container"></div>
 <script type="module" src="js/threeScene.js"></script>
 </template>
 </is-land>
+</div>
 
     </main>
+
+    <footer class="site-footer">
+      <p>Gavin Redding &middot; <a href="https://github.com/GwR419/My-11ty-site">GitHub</a> &middot; <a href="https://www.zotero.org/groups/6658441/generative_ai_in_games/library">Zotero research library</a></p>
+    </footer>
 
 </body>
 </html>
