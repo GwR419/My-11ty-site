@@ -28,9 +28,15 @@ const light = new THREE.DirectionalLight(0xffffff, 2);
 light.position.set(2, 3, 4);
 scene.add(light, new THREE.AmbientLight(0xffffff, 0.4));
 
+// Cycle the cube's hue while it spins, so the "placeholder" scene has
+// some life to it even before you swap in your own model/material.
+let hue = 0.58; // starts near the site's existing blue accent
+
 function animate() {
   cube.rotation.x += 0.01;
   cube.rotation.y += 0.01;
+  hue = (hue + 0.0015) % 1;
+  cube.material.color.setHSL(hue, 0.65, 0.65);
   renderer.render(scene, camera);
   requestAnimationFrame(animate);
 }

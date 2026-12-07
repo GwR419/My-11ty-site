@@ -20,12 +20,12 @@ permalink: gallery.html
     <button @click="active = 'v'" :class="{ on: active === 'v' }" :aria-pressed="active === 'v'">V</button>
     <button @click="active = 'kojima'" :class="{ on: active === 'kojima' }" :aria-pressed="active === 'kojima'">Kojima</button>
   </div>
-  <section class="topic" v-show="active === 'all' || active === 'setup'">
+  <section class="topic reveal" v-show="active === 'all' || active === 'setup'">
     <h3>Setup</h3>
     <img src="img/setup/daw-fl-studio.jpg" alt="FL Studio open with a blue theme, the sample browser full of Cymatics packs on the left and Hatsune Miku art in the empty workspace">
     <img src="img/setup/pc-build.jpg" alt="A glass PC case in a dark room, lit up in blue and purple, with fans and a small cooler screen showing anime art">
   </section>
-  <section class="topic" v-show="active === 'all' || active === 'cat'">
+  <section class="topic reveal" v-show="active === 'all' || active === 'cat'">
     <h3>Cat</h3>
     <img src="img/cat/on-the-floor.jpg" alt="A black and white tuxedo cat with yellow eyes sitting on a wood floor, looking up at the camera">
     <img src="img/cat/on-the-shelf.jpg" alt="The tuxedo cat sitting on a white shelf next to a bag of coffee, eyes wide">
@@ -33,12 +33,12 @@ permalink: gallery.html
     <img src="img/cat/in-a-box.jpg" alt="The tuxedo cat sitting inside an open cardboard box in a living room">
     <img src="img/cat/side-view.jpg" alt="The tuxedo cat in profile, looking to the side, with a Christmas tree in the background">
   </section>
-  <section class="topic" v-show="active === 'all' || active === 'v'">
+  <section class="topic reveal" v-show="active === 'all' || active === 'v'">
     <h3>V</h3>
     <img src="img/v/arms-crossed.jpg" alt="My V from Cyberpunk 2077 at night, arms crossed with a pistol in each hand, wearing glowing visor glasses and a black and white NUSA jacket">
     <img src="img/v/pistols-up.jpg" alt="My V from Cyberpunk 2077 holding two pistols up beside her head, next to a graffiti-covered wall">
   </section>
-  <section class="topic" v-show="active === 'all' || active === 'kojima'">
+  <section class="topic reveal" v-show="active === 'all' || active === 'kojima'">
     <h3>Kojima</h3>
     <img src="img/kojima/bounty-screen.jpg" alt="Hideo Kojima's character in Cyberpunk 2077 on a red NCPD bounty screen that reads Bounty Issued">
     <img src="img/kojima/yellow-burst.jpg" alt="Hideo Kojima's character in Cyberpunk 2077 looking down, framed by bright yellow comic-style speed lines">

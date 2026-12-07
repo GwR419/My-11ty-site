@@ -10,6 +10,15 @@ permalink: guide.html
     <p class="dek">Generative AI is already inside the game art pipeline. This is the orientation I wish someone had handed me before I started reading about it — what's actually changing, who's angry about it and why, and what to do with that as someone about to walk into this industry myself.</p>
   </header>
 
+  <div class="img-placeholder reveal" style="--ph-ratio: 21/9;">
+    <svg class="ph-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+      <rect x="3" y="3" width="18" height="18" rx="2"/>
+      <circle cx="8.5" cy="8.5" r="1.5"/>
+      <path d="M21 15l-5-5L5 21"/>
+    </svg>
+    <p>Add a banner image here<br><span class="ph-hint">suggested: a concept-art screenshot, or a side-by-side of human vs. AI-generated art</span></p>
+  </div>
+
   <nav class="guide-toc" aria-label="Guide sections">
     <ol>
     {% for section in collections.sectionsByOrder %}
@@ -19,7 +28,7 @@ permalink: guide.html
   </nav>
 
   {% for section in collections.sectionsByOrder %}
-  <section class="guide-section" id="section-{{ section.data.order }}">
+  <section class="guide-section reveal" id="section-{{ section.data.order }}">
     <p class="section-label">{{ loop.index }} / {{ collections.sectionsByOrder.length }}</p>
     <h2>{{ section.data.title }}</h2>
     <div class="guide-body">
@@ -28,7 +37,7 @@ permalink: guide.html
   </section>
   {% endfor %}
 
-  <aside class="guide-next">
+  <aside class="guide-next reveal">
     <h2>Where to Go Next</h2>
     <p>If you only click three links out of everything on this page, make them these:</p>
     <ul>
