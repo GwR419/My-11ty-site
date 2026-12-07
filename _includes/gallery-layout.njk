@@ -13,7 +13,7 @@ layout: base.njk
     </div>
     <p aria-live="polite">Showing: <span v-text="active"></span></p>
     {% for topic, images in gallery %}
-    <section class="topic" v-show="active === 'all' || active === '{{ topic }}'">
+    <section class="topic reveal" v-show="active === 'all' || active === '{{ topic }}'">
       <h3>{{ topic }}</h3>
       <div class="row">
         {% for image in images %}
