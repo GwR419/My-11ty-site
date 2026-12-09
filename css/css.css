@@ -1,11 +1,12 @@
 :root {
-  --bg: #f1ead9;
-  --panel: #e7ddc6;
-  --ink: #2b241c;
-  --muted: #6e6253;
-  --border: #c9b998;
-  --accent: #c0392b;   /* rust red — primary accent, used sparingly on purpose */
-  --accent-2: #3d6b5c;  /* pine green — secondary, for hover/alt states */
+  --bg: #0d0b09;
+  --panel: #1c1712;
+  --ink: #ece7da;
+  --muted: #a79b89;
+  --border: #5c5040;
+  --nav-bg: #100d0a;
+  --accent: #d9503f;   /* rust red — primary accent, used sparingly on purpose */
+  --accent-2: #5fae92;  /* pine green — secondary, for hover/alt states */
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
   --serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
 }
@@ -14,8 +15,13 @@ body {
   margin: 0;
   font-family: var(--serif);
   line-height: 1.65;
-  background-color: var(--bg);
   color: var(--ink);
+  background-color: var(--bg);
+  background-image: linear-gradient(rgba(8, 6, 4, 0.6), rgba(8, 6, 4, 0.6)), url('../img/bg-freddy.jpg');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
 /* Scroll progress bar */
@@ -31,14 +37,15 @@ body {
 }
 
 .site-nav {
-  background-color: var(--ink);
+  background-color: var(--nav-bg);
   padding: 1rem 2rem;
   font-family: var(--mono);
   font-size: 0.92rem;
+  border-bottom: 1px solid var(--border);
 }
 
 .site-nav a {
-  color: var(--bg);
+  color: var(--ink);
   text-decoration: none;
   margin-right: 1rem;
 }
@@ -169,7 +176,7 @@ code {
   text-align: center;
   padding: 1rem;
   margin-bottom: 1.5rem;
-  background-color: rgba(192, 57, 43, 0.04);
+  background-color: rgba(10, 8, 6, 0.7);
 }
 
 .img-placeholder p {
