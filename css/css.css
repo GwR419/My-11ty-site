@@ -145,8 +145,8 @@ code {
 }
 
 .hero-image {
-  flex: 1 1 220px;
-  max-width: 280px;
+  flex: 0 0 140px;
+  max-width: 140px;
 }
 
 .hero-photo {
@@ -154,7 +154,7 @@ code {
   width: 100%;
   border: 2px solid var(--ink);
   object-fit: cover;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 1 / 1;
 }
 
 /* Image placeholders you can swap for real <img> tags later */
