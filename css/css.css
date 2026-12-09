@@ -149,6 +149,14 @@ code {
   max-width: 280px;
 }
 
+.hero-photo {
+  display: block;
+  width: 100%;
+  border: 2px solid var(--ink);
+  object-fit: cover;
+  aspect-ratio: 3 / 4;
+}
+
 /* Image placeholders you can swap for real <img> tags later */
 .img-placeholder {
   aspect-ratio: var(--ph-ratio, 16 / 9);
