@@ -5,8 +5,8 @@ layout: base.njk
 
 <header class="page-intro hero-split">
   <div class="hero-text">
-    <h1>Hey, I'm Gavin.</h1>
-    <p class="dek">I'm a DIGIT major at Penn State Behrend (minors in game development and music tech), and this site is my sandbox for DIGIT 400 &mdash; a few islands demos, a couple of galleries, and the Tech Issue Guide below on what generative AI is doing to game art pipelines.</p>
+    <h1>I'm Gavin.</h1>
+    <p class="dek">I'm a DIGIT major at Penn State Behrend (minors in game development and music tech), and this site is my sandbox for DIGIT 400 a few islands demos, a couple of galleries, and the Tech Issue Guide below on what generative AI is doing to game art pipelines.</p>
   </div>
   <div class="hero-image">
     <img src="img/me.jpg" alt="Gavin Redding" class="hero-photo">
