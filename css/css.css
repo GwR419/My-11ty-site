@@ -177,6 +177,24 @@ code {
   font-style: normal;
 }
 
+.network-shot {
+  margin-bottom: 1.5rem;
+}
+
+.network-shot img {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  border: 1px solid var(--border);
+}
+
+.img-caption {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
 /* Home page link cards */
 .card-grid {
   display: grid;

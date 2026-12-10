@@ -29,8 +29,9 @@
   <h1>Islands</h1>
   <p class="dek">Each demo below ships zero JavaScript until it actually scrolls into view, which is the whole pitch of the islands architecture (built with @11ty/is-land and petite-vue). Open your network tab and watch the JS load in as you scroll.</p>
 </header>
-<div class="img-placeholder" style="--ph-ratio: 16/9;">
-  <p>screenshot goes here &mdash; your network tab showing the lazy-loaded JS chunks</p>
+<div class="network-shot">
+  <img src="img/network-tab.png" alt="Network tab showing is-land.js, css, and the background image loading up front, with petite-vue.js and threeScene.js (highlighted) loading later after scrolling the islands into view.">
+  <p class="img-caption">Real network data from this page &mdash; petite-vue.js and threeScene.js (highlighted) only show up once you scroll their islands into view.</p>
 </div>
 <div class="island-demo reveal">
 <h2>A petite-vue counter</h2>
