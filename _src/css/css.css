@@ -287,9 +287,8 @@ code {
 }
 
 .guide-hero {
-  padding: 2.5rem 0 2rem;
-  border-bottom: 1px dashed var(--border);
-  margin-bottom: 2rem;
+  padding: 2.5rem 0 1rem;
+  margin-bottom: 1rem;
 }
 
 .guide-hero h1 {

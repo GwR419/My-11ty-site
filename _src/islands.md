@@ -11,7 +11,7 @@ permalink: islands.html
 
 <div class="network-shot">
   <img src="img/network-tab.png" alt="Network tab showing is-land.js, css, and the background image loading up front, with petite-vue.js and threeScene.js (highlighted) loading later after scrolling the islands into view.">
-  <p class="img-caption">Real network data from this page &mdash; petite-vue.js and threeScene.js (highlighted) only show up once you scroll their islands into view.</p>
+  <p class="img-caption">Real network data from this page. petite-vue.js and threeScene.js (highlighted) only show up once you scroll their islands into view.</p>
 </div>
 
 <div class="island-demo reveal">
@@ -37,7 +37,7 @@ permalink: islands.html
 
 <div class="island-demo reveal">
 <h2>Reusable counters</h2>
-<p class="demo-note">Same component, two instances &mdash; proving the pattern scales without copy-pasting the logic.</p>
+<p class="demo-note">Same component, two instances, proving the pattern scales without copy-pasting the logic.</p>
 
 <is-land on:visible>
 
@@ -70,7 +70,7 @@ permalink: islands.html
 
 <div class="island-demo reveal">
 <h2>Three.js scene</h2>
-<p class="demo-note">A bundled Three.js scene that only loads once it's on screen, and cycles its own color while it spins &mdash; not on every page that happens to link here.</p>
+<p class="demo-note">A bundled Three.js scene that only loads once it's on screen, and cycles its own color while it spins. It doesn't load on every page that happens to link here, just this one.</p>
 
 <is-land on:visible>
 <template data-island>
