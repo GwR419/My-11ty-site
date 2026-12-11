@@ -298,6 +298,19 @@ code {
   margin: 0 0 1rem;
 }
 
+.guide-banner {
+  margin-bottom: 2rem;
+}
+
+.guide-banner img {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid var(--border);
+}
+
 .guide-hero .dek {
   font-size: 1.05rem;
   color: var(--muted);
