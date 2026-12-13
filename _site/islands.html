@@ -3,11 +3,7 @@
 <head>
      <meta charset="UTF-8">
      <meta name="viewport"
-           content="width=device-width,
-           user-scalable=no,
-           initial-scale=1.0,
-           maximum-scale=1.0,
-           minimum-scale=1.0">
+           content="width=device-width, initial-scale=1.0">
      <meta http-equiv="X-UA-Compatible"
            content="ie=edge">
      <title>Islands</title>
@@ -16,6 +12,8 @@
      <script type="module" src="js/is-land.js"></script>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
     <nav class="site-nav">
       <a href="index.html">Home</a>
       <a href="guide.html">Guide</a>
@@ -24,10 +22,10 @@
       <a href="ai-use.html">AI Use</a>
     </nav>
 
-    <main>
+    <main id="main-content">
     <header class="page-intro">
   <h1>Islands</h1>
-  <p class="dek">Each demo below ships zero JavaScript until it actually scrolls into view, which is the whole pitch of the islands architecture (built with @11ty/is-land and petite-vue). Open your network tab and watch the JS load in as you scroll.</p>
+  <p class="dek">Each demo below ships zero JavaScript until it actually scrolls into view, which is the whole pitch of the islands architecture (built with <a href="https://github.com/11ty/is-land" target="_blank" rel="noopener">@11ty/is-land</a> and <a href="https://github.com/vuejs/petite-vue" target="_blank" rel="noopener">petite-vue</a>). Open your network tab and watch the JS load in as you scroll.</p>
 </header>
 <div class="network-shot">
   <img src="img/network-tab.png" alt="Network tab showing is-land.js, css, and the background image loading up front, with petite-vue.js and threeScene.js (highlighted) loading later after scrolling the islands into view.">
@@ -79,7 +77,7 @@
 </div>
 <div class="island-demo reveal">
 <h2>Three.js scene</h2>
-<p class="demo-note">A bundled Three.js scene that only loads once it's on screen, and cycles its own color while it spins. It doesn't load on every page that happens to link here, just this one.</p>
+<p class="demo-note">A bundled <a href="https://threejs.org/" target="_blank" rel="noopener">Three.js</a> scene that only loads once it's on screen, and cycles its own color while it spins. It doesn't load on every page that happens to link here, just this one.</p>
 <is-land on:visible>
 <template data-island>
 <div id="scene-container"></div>
@@ -92,7 +90,11 @@
 
     <footer class="site-footer">
       <p>Gavin Redding &middot; <a href="https://github.com/GwR419/My-11ty-site">GitHub</a> &middot; <a href="https://www.zotero.org/groups/6658441/generative_ai_in_games/library">Zotero research library</a></p>
-      <p class="badge-row"><a href="https://www.aihonestybadge.com" target="_blank" rel="noopener"><img src="https://www.aihonestybadge.com/badges/ai-assisted-small.svg" alt="AI Assisted" height="20"></a></p>
+      <p class="badge-row">
+        <a href="https://www.aihonestybadge.com" target="_blank" rel="noopener"><img src="https://www.aihonestybadge.com/badges/ai-assisted-small.svg" alt="AI Assisted" height="20"></a>
+        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license"><img src="https://licensebuttons.net/l/by/4.0/88x31.png" alt="Creative Commons Attribution 4.0 License" height="20"></a>
+      </p>
+      <p class="license-note">This site and its writing are licensed <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a>: reuse it, just credit me.</p>
     </footer>
 
 </body>

@@ -6,7 +6,7 @@ permalink: islands.html
 
 <header class="page-intro">
   <h1>Islands</h1>
-  <p class="dek">Each demo below ships zero JavaScript until it actually scrolls into view, which is the whole pitch of the islands architecture (built with @11ty/is-land and petite-vue). Open your network tab and watch the JS load in as you scroll.</p>
+  <p class="dek">Each demo below ships zero JavaScript until it actually scrolls into view, which is the whole pitch of the islands architecture (built with <a href="https://github.com/11ty/is-land" target="_blank" rel="noopener">@11ty/is-land</a> and <a href="https://github.com/vuejs/petite-vue" target="_blank" rel="noopener">petite-vue</a>). Open your network tab and watch the JS load in as you scroll.</p>
 </header>
 
 <div class="network-shot">
@@ -70,7 +70,7 @@ permalink: islands.html
 
 <div class="island-demo reveal">
 <h2>Three.js scene</h2>
-<p class="demo-note">A bundled Three.js scene that only loads once it's on screen, and cycles its own color while it spins. It doesn't load on every page that happens to link here, just this one.</p>
+<p class="demo-note">A bundled <a href="https://threejs.org/" target="_blank" rel="noopener">Three.js</a> scene that only loads once it's on screen, and cycles its own color while it spins. It doesn't load on every page that happens to link here, just this one.</p>
 
 <is-land on:visible>
 <template data-island>
