@@ -21,6 +21,12 @@ body {
   background-position: center top;
   background-repeat: no-repeat;
   background-attachment: fixed;
+  /* ebb: Way up here on the body element, we're setting up a flex container on the body to control how the nav bar is
+  positioned more responsively. */
+  display: flex;
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
+  align-items: flex-start;
 }
 
 .skip-link {
@@ -43,9 +49,18 @@ button:focus-visible {
   outline: 2px solid var(--accent-2);
   outline-offset: 2px;
 }
-
+  /* 2026-12-21 ebb: Setting position:absolute in the .site-nav styling below
+   is a problem for narrow screens, or really even on
+  small laptops: your nav bar's absolute positioning lets it overlap the
+  main sections in the body. If you're sticking to this, you're serving your site
+  only to wide-screen monitors. Presuming you don't want to be that exclusive,
+  what you want is a more responsive design.  I definitely recommend
+  that you set up flex containers, setting the outer container as the body element,
+  to let the screen handle the resizing and prevent overlap. So I'm commenting out this
+  part of the code to set that up and you can see how it works.
 .site-nav {
   position: absolute;
+
   top: 2.6rem;
   right: 2rem;
   display: flex;
@@ -55,6 +70,36 @@ button:focus-visible {
   font-size: 2rem;
   z-index: 10;
 }
+*/
+/* ebb: NEW FOR FLEX CONTAINER DESIGN, controlling the size of the pieces.
+For a sidebar that becomes a top bar without any @media rules,
+check out the Sidebar chapter of Every Layout: https://every-layout.dev/layouts/sidebar/
+
+Because your nav is so narrow, we're not adapting that directly.
+You want to set an ideal width for your content
+instead of the books "50% rule". So, in the code I'm introducing here:
+main { flex: 999 1 40rem; } means "take all the spare space, but wrap below 40rem."
+*/
+main {
+  flex: 999 1 40rem; /* grow to take almost all spare space; wrap below 40rem */
+  min-width: 0;
+  max-width: none;
+}
+main > * { max-width: 1036px; }
+
+.site-footer { flex-basis: 100%; }
+
+.site-nav {
+  flex: 1 1 9rem; /* Nav bar stays narrow: ~9rem wide beside main, but fills the line when it wraps. */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: baseline;
+  gap: 0.4rem 1.5rem;
+  font-size: clamp(1.25rem, 2.5vw, 2rem);
+  padding: 2.6rem 2rem 0 1rem;
+}
+/* ebb: END site nav in flex container styling */
 
 .site-nav a {
   color: var(--ink);
